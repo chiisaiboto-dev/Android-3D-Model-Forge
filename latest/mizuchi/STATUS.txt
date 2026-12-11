@@ -1,1 +1,1 @@
-run=5 type=mizuchi status=success sha=584fe9826ac8513d1edd1aa9fd805a5aee014f16
+run=6 type=mizuchi status=failure sha=d0f9db76f189169c36471debe01e4b9d0fde9362
