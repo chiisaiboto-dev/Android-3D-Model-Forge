@@ -11,7 +11,7 @@ import math
 HEIGHT = 1.72
 SHOULDER_Z = 1.31
 HIP_X = 0.115
-REACH = 0.67
+REACH = 0.70
 
 
 def bones():
@@ -26,10 +26,10 @@ def bones():
     for side, sign in (("L", 1), ("R", -1)):
         b += [
             (f"upper_arm.{side}", (0.17 * sign, 0, SHOULDER_Z),
-             (0.36 * sign, 0, SHOULDER_Z), "spine"),
-            (f"forearm.{side}", (0.36 * sign, 0, SHOULDER_Z),
-             (0.54 * sign, 0, SHOULDER_Z), f"upper_arm.{side}"),
-            (f"hand.{side}", (0.54 * sign, 0, SHOULDER_Z),
+             (0.38 * sign, 0, SHOULDER_Z), "spine"),
+            (f"forearm.{side}", (0.38 * sign, 0, SHOULDER_Z),
+             (0.57 * sign, 0, SHOULDER_Z), f"upper_arm.{side}"),
+            (f"hand.{side}", (0.57 * sign, 0, SHOULDER_Z),
              (REACH * sign, 0, SHOULDER_Z), f"forearm.{side}"),
             (f"thigh.{side}", (HIP_X * sign, 0, 0.91),
              (HIP_X * sign, 0, 0.48), "pelvis"),
@@ -168,22 +168,22 @@ def build(a, material, part):
     # Sleeves and arms: T-pose is retained for the shared rig and validation.
     for side, sign in (("L", 1), ("R", -1)):
         add(f"KimonoSleeve_{side}", "sphere", (0.22, 0.145, 0.115),
-            (0.245 * sign, 0, SHOULDER_Z), mats["black"],
+            (0.255 * sign, 0, SHOULDER_Z), mats["black"],
             f"upper_arm.{side}", subsurf=1)
         add(f"SleeveCuff_{side}", "cyl", (0.115, 0.125, 0.035),
-            (0.385 * sign, 0, SHOULDER_Z), mats["crimson"],
+            (0.405 * sign, 0, SHOULDER_Z), mats["crimson"],
             f"upper_arm.{side}", rot=(0, 90, 0), bevel=0.012, subsurf=1)
         add(f"UpperArm_{side}", "cyl", (0.105, 0.105, 0.205),
-            (0.29 * sign, 0, SHOULDER_Z), mats["skin"],
+            (0.30 * sign, 0, SHOULDER_Z), mats["skin"],
             f"upper_arm.{side}", rot=(0, 90, 0), bevel=0.025, subsurf=1, segments=24)
         add(f"Forearm_{side}", "cyl", (0.078, 0.078, 0.19),
-            (0.465 * sign, 0, SHOULDER_Z), mats["skin"],
+            (0.49 * sign, 0, SHOULDER_Z), mats["skin"],
             f"forearm.{side}", rot=(0, 90, 0), bevel=0.02, subsurf=1, segments=24)
         add(f"Hand_{side}", "sphere", (0.095, 0.075, 0.075),
-            (0.615 * sign, 0, SHOULDER_Z), mats["skin"],
+            (0.645 * sign, 0, SHOULDER_Z), mats["skin"],
             f"hand.{side}", subsurf=1)
         add(f"Thumb_{side}", "sphere", (0.045, 0.035, 0.04),
-            (0.59 * sign, -0.045, SHOULDER_Z - 0.025), mats["skin"],
+            (0.62 * sign, -0.045, SHOULDER_Z - 0.025), mats["skin"],
             f"hand.{side}", subsurf=1)
 
     return P
