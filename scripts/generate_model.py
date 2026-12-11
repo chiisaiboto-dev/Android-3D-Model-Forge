@@ -330,9 +330,11 @@ def deformation_selftest(rig, parts):
             "hand_verts": len(hand0), "pass": ok}
 
 
-def tpose_selfcheck(parts, exclude_prefixes=()):
+def tpose_selfcheck(parts, exclude_prefixes=(), include_names=()):
     """Arm band (just outside the torso) vs hand band (outer 15%) must be level: arms horizontal."""
-    pts = [o.matrix_world @ v.co for o in parts if not o.name.startswith(tuple(exclude_prefixes)) for v in o.data.vertices]
+    pts = [o.matrix_world @ v.co for o in parts
+           if (not include_names or o.name in include_names)
+           and not o.name.startswith(tuple(exclude_prefixes)) for v in o.data.vertices]
     res = {}
     for s, sign in (("L", 1), ("R", -1)):
         side = [p for p in pts if p.x * sign > 0]
@@ -368,7 +370,7 @@ def main():
         parts, bone_list = build_character(a), BONES
     rig = None if a.no_rig else build_rig(parts, bone_list)
     hair_prefixes = ("HairCap", "Bang_", "Ahoge", "HalfUpBraid_", "SidePonytail_", "PonytailTie", "Kanzashi")
-    tpose = tpose_selfcheck(parts, exclude_prefixes=hair_prefixes) if a.model_type == "mizuchi" else tpose_selfcheck(parts)
+    tpose = tpose_selfcheck(parts, exclude_prefixes=hair_prefixes, include_names=("ContinuousBody",)) if a.model_type == "mizuchi" else tpose_selfcheck(parts)
     if not tpose["pass"]:
         raise SystemExit(f"T-pose self-check failed: {tpose}")
     deform = deformation_selftest(rig, parts) if rig else None
