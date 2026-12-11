@@ -27,15 +27,16 @@ EXPECTED_PARTS = {
     "lizard_warrior": ["Body", "Arms", "Dagger_L", "Dagger_R"],
     "lizard_refined": ["Body", "Armour", "Loincloth", "Dagger_L", "Dagger_R"],
     "snow_buddy": ["Body", "Head", "Eye_L", "Eye_R", "Mouth", "Tongue", "CoolRim_L", "CoolRim_R"],
+    "mizuchi": ["Head", "Neck", "BlackBodice", "CrimsonFrontPanel", "GoldObi", "HairCap", "Ahoge", "KanzashiPin", "EmeraldIris_L", "EmeraldIris_R", "SidePonytail_0", "SidePonytail_3", "Boot_L", "Boot_R", "Hand_L", "Hand_R"],
 }
 # max arm thickness / height; gorilla arms measure ~0.15 H in the reference plus fur tufts
-LIMB_RATIO = {"chibi_humanoid": 0.15, "clay_chibi": 0.15, "gorilla": 0.22, "round_buddy": 0.15, "snow_buddy": 0.15, "lizard_refined": 0.15, "lizard_warrior": 0.15}
+LIMB_RATIO = {"chibi_humanoid": 0.15, "clay_chibi": 0.15, "gorilla": 0.22, "round_buddy": 0.15, "snow_buddy": 0.15, "lizard_refined": 0.15, "lizard_warrior": 0.15, "mizuchi": 0.18}
 # feet longer than wide (humanoid shoes); gorilla feet in the reference are wider than long
-LONG_FEET = {"chibi_humanoid": True, "clay_chibi": True, "gorilla": False, "round_buddy": True, "snow_buddy": True, "lizard_refined": False, "lizard_warrior": False}  # clawed feet splay wide
-HEAD_RATIO = {"chibi_humanoid": 0.3, "clay_chibi": 0.3, "gorilla": 0.2, "round_buddy": 0.3, "snow_buddy": 0.3, "lizard_refined": 0.15, "lizard_warrior": 0.15}  # min head+neck above shoulders / height
+LONG_FEET = {"chibi_humanoid": True, "clay_chibi": True, "gorilla": False, "round_buddy": True, "snow_buddy": True, "lizard_refined": False, "lizard_warrior": False, "mizuchi": True}  # clawed feet splay wide
+HEAD_RATIO = {"chibi_humanoid": 0.3, "clay_chibi": 0.3, "gorilla": 0.2, "round_buddy": 0.3, "snow_buddy": 0.3, "lizard_refined": 0.15, "lizard_warrior": 0.15, "mizuchi": 0.15}  # min head+neck above shoulders / height
 EXPECTED_BONES = ["root", "pelvis", "spine", "neck", "head"] + [
     f"{b}.{s}" for b in ("upper_arm", "forearm", "hand", "thigh", "shin", "foot") for s in ("L", "R")]
-MIN_MATERIALS = {"chibi_humanoid": 5, "clay_chibi": 1, "gorilla": 2, "round_buddy": 2, "snow_buddy": 3, "lizard_refined": 3, "lizard_warrior": 3}
+MIN_MATERIALS = {"chibi_humanoid": 5, "clay_chibi": 1, "gorilla": 2, "round_buddy": 2, "snow_buddy": 3, "lizard_refined": 3, "lizard_warrior": 3, "mizuchi": 8}
 MAX_ARM_ANGLE_DEG = 8.0   # T-pose: arms within 8 degrees of horizontal (an A-pose is ~30-45)
 
 
@@ -127,7 +128,12 @@ def main():
     for o in meshes.values():
         ev = o.evaluated_get(dg)
         pts += [ev.matrix_world @ v.co for v in ev.data.vertices]
-    geometry_tpose(c, pts, height, HEAD_RATIO[a.model_type], LIMB_RATIO[a.model_type], LONG_FEET[a.model_type])
+    arm_pts = None
+    if a.model_type == "mizuchi":
+        hair_prefixes = ("HairCap", "Bang_", "Ahoge", "HalfUpBraid_", "SidePonytail_", "PonytailTie", "Kanzashi")
+        arm_pts = [ev.matrix_world @ v.co for o in meshes.values() if not o.name.startswith(hair_prefixes)
+                   for ev in (o.evaluated_get(dg),) for v in ev.data.vertices]
+    geometry_tpose(c, pts, height, HEAD_RATIO[a.model_type], LIMB_RATIO[a.model_type], LONG_FEET[a.model_type], arm_pts=arm_pts)
 
     # 3b. Part-level T-pose checks (multi-part generators only).
     if a.model_type == "chibi_humanoid" and not missing:
@@ -188,10 +194,11 @@ def _mean(pts):
     return sum(pts, Vector()) / len(pts) if pts else None
 
 
-def geometry_tpose(c, pts, height, head_ratio, limb_ratio, long_feet=True):
+def geometry_tpose(c, pts, height, head_ratio, limb_ratio, long_feet=True, arm_pts=None):
     arm_angles = {}
+    arm_source = arm_pts if arm_pts is not None else pts
     for s, sign in (("L", 1), ("R", -1)):
-        side = [p for p in pts if p.x * sign > 0]
+        side = [p for p in arm_source if p.x * sign > 0]
         reach = max(abs(p.x) for p in side)
         bands = [_mean([p for p in side if lo_ <= abs(p.x) <= hi_]) for lo_, hi_ in
                  ((0.55 * reach, 0.65 * reach), (0.70 * reach, 0.80 * reach), (0.88 * reach, reach))]  # bands relative to reach

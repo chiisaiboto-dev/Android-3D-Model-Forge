@@ -23,12 +23,13 @@ import clay_chibi  # noqa: E402
 import gorilla  # noqa: E402
 import lizard_refined  # noqa: E402
 import lizard_warrior  # noqa: E402
+import mizuchi  # noqa: E402
 import round_buddy  # noqa: E402
 import snow_buddy  # noqa: E402
 import export_model  # noqa: E402
 
 GENERATOR_VERSION = "0.2.0"
-DEFAULT_NAMES = {"chibi_humanoid": "Forge Kid", "clay_chibi": "Clay Chibi", "gorilla": "Gorilla", "round_buddy": "Round Buddy", "snow_buddy": "Snow Buddy", "lizard_warrior": "Lizard Warrior", "lizard_refined": "Lizard Warrior Refined"}
+DEFAULT_NAMES = {"chibi_humanoid": "Forge Kid", "clay_chibi": "Clay Chibi", "gorilla": "Gorilla", "round_buddy": "Round Buddy", "snow_buddy": "Snow Buddy", "lizard_warrior": "Lizard Warrior", "lizard_refined": "Lizard Warrior Refined", "mizuchi": "Mizuchi"}
 
 # --- T-pose construction parameters (the validator re-checks these on the exported GLB) ---
 SHOULDER_Z = 0.645
@@ -329,9 +330,9 @@ def deformation_selftest(rig, parts):
             "hand_verts": len(hand0), "pass": ok}
 
 
-def tpose_selfcheck(parts):
+def tpose_selfcheck(parts, exclude_prefixes=()):
     """Arm band (just outside the torso) vs hand band (outer 15%) must be level: arms horizontal."""
-    pts = [o.matrix_world @ v.co for o in parts for v in o.data.vertices]
+    pts = [o.matrix_world @ v.co for o in parts if not o.name.startswith(tuple(exclude_prefixes)) for v in o.data.vertices]
     res = {}
     for s, sign in (("L", 1), ("R", -1)):
         side = [p for p in pts if p.x * sign > 0]
@@ -361,10 +362,13 @@ def main():
         parts, bone_list = gorilla.build(a, material, part), gorilla.bones()
     elif a.model_type == "snow_buddy":
         parts, bone_list = snow_buddy.build(a, material), snow_buddy.bones()
+    elif a.model_type == "mizuchi":
+        parts, bone_list = mizuchi.build(a, material, part), mizuchi.bones()
     else:
         parts, bone_list = build_character(a), BONES
     rig = None if a.no_rig else build_rig(parts, bone_list)
-    tpose = tpose_selfcheck(parts)
+    hair_prefixes = ("HairCap", "Bang_", "Ahoge", "HalfUpBraid_", "SidePonytail_", "PonytailTie", "Kanzashi")
+    tpose = tpose_selfcheck(parts, exclude_prefixes=hair_prefixes) if a.model_type == "mizuchi" else tpose_selfcheck(parts)
     if not tpose["pass"]:
         raise SystemExit(f"T-pose self-check failed: {tpose}")
     deform = deformation_selftest(rig, parts) if rig else None

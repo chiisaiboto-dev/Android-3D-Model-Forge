@@ -10,6 +10,9 @@ class TestChangedModels(unittest.TestCase):
     def test_own_script_builds_only_that_model(self):
         self.assertEqual(models_to_build(["scripts/round_buddy.py"], "tweak"), ["round_buddy"])
 
+    def test_mizuchi_script_builds_only_mizuchi(self):
+        self.assertEqual(models_to_build(["scripts/mizuchi.py"], "add Mizuchi"), ["mizuchi"])
+
     def test_reference_images_count_as_own_files(self):
         self.assertEqual(models_to_build(["assets/reference/gorilla/side-right.png"], ""), ["gorilla"])
 
