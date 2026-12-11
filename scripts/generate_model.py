@@ -335,14 +335,20 @@ def tpose_selfcheck(parts, exclude_prefixes=(), include_names=()):
     pts = [o.matrix_world @ v.co for o in parts
            if (not include_names or o.name in include_names)
            and not o.name.startswith(tuple(exclude_prefixes)) for v in o.data.vertices]
-    res = {}
+    res = {"body_vertex_count": len(pts)}
     for s, sign in (("L", 1), ("R", -1)):
         side = [p for p in pts if p.x * sign > 0]
         reach = max(abs(p.x) for p in side)
-        root = _centroid([p for p in side if 0.55 * reach <= abs(p.x) <= 0.65 * reach])  # outside head/torso width
-        hand = _centroid([p for p in side if abs(p.x) >= 0.85 * reach])
+        root_pts = [p for p in side if 0.55 * reach <= abs(p.x) <= 0.65 * reach]
+        hand_pts = [p for p in side if abs(p.x) >= 0.85 * reach]
+        root = _centroid(root_pts)
+        hand = _centroid(hand_pts)
         res[f"arm_angle_deg_{s}"] = round(math.degrees(math.atan2(abs(hand.z - root.z), abs(hand.x - root.x))), 3)
-    res["pass"] = all(v <= 5.0 for v in res.values())
+        res[f"arm_diag_{s}"] = {"reach": round(reach, 4), "root_n": len(root_pts), "hand_n": len(hand_pts),
+            "root_xyz": [round(v, 4) for v in root], "hand_xyz": [round(v, 4) for v in hand],
+            "root_z_range": [round(min(p.z for p in root_pts), 4), round(max(p.z for p in root_pts), 4)],
+            "hand_z_range": [round(min(p.z for p in hand_pts), 4), round(max(p.z for p in hand_pts), 4)]}
+    res["pass"] = all(res[f"arm_angle_deg_{s}"] <= 5.0 for s in ("L", "R"))
     return res
 
 
