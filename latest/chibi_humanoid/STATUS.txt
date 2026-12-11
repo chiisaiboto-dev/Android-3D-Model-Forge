@@ -1,1 +1,1 @@
-run=1 type=chibi_humanoid status=failure sha=b8361a21d18b5e81ff13f9f41c11a4dcd0d7642a
+run=3 type=chibi_humanoid status=success sha=abe148a01f9cc9c77b53c83427cc329673e33d33
