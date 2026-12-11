@@ -1,5 +1,5 @@
 {
-  "overall": "FAIL",
+  "overall": "PASS",
   "glb": "mizuchi.glb",
   "checks": [
     {
@@ -25,7 +25,7 @@
     {
       "check": "size_reasonable",
       "pass": true,
-      "detail": "4059484 bytes"
+      "detail": "4037028 bytes"
     },
     {
       "check": "expected_parts_present",
@@ -40,7 +40,7 @@
     {
       "check": "bbox_nonzero",
       "pass": true,
-      "detail": "size (1.323, 0.477, 1.961) m"
+      "detail": "size (1.383, 0.477, 1.961) m"
     },
     {
       "check": "scale_usable",
@@ -70,7 +70,7 @@
     {
       "check": "geom_tpose_arm_L",
       "pass": true,
-      "detail": "forearm/hand 2.87 deg from horizontal vs upper arm (max 8.0)"
+      "detail": "forearm/hand 2.88 deg from horizontal vs upper arm (max 8.0)"
     },
     {
       "check": "geom_arm_is_limb_L",
@@ -90,7 +90,7 @@
     {
       "check": "geom_tpose_arm_R",
       "pass": true,
-      "detail": "forearm/hand 2.87 deg from horizontal vs upper arm (max 8.0)"
+      "detail": "forearm/hand 2.88 deg from horizontal vs upper arm (max 8.0)"
     },
     {
       "check": "geom_arm_is_limb_R",
@@ -124,8 +124,8 @@
     },
     {
       "check": "geom_tpose_span",
-      "pass": false,
-      "detail": "span 1.323 m vs height 1.961 m"
+      "pass": true,
+      "detail": "span 1.383 m vs height 1.961 m"
     },
     {
       "check": "skin_in_glb",
@@ -170,7 +170,7 @@
   ],
   "summary": {
     "valid": true,
-    "bytes": 4059484,
+    "bytes": 4037028,
     "meshes": 68,
     "mesh_nodes": [
       "Ahoge",
@@ -283,17 +283,17 @@
   "dimensions_m": {
     "height": 1.9611,
     "size_xyz": [
-      1.3233,
+      1.3833,
       0.4769,
       1.9611
     ],
     "bbox_min": [
-      -0.6617,
+      -0.6917,
       -0.2855,
       0.0051
     ],
     "bbox_max": [
-      0.6617,
+      0.6917,
       0.1914,
       1.9662
     ]

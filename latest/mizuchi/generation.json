@@ -27,12 +27,12 @@
     "Mizuchi_Warm_Gold"
   ],
   "bbox_min_m": [
-    -0.6617,
+    -0.6917,
     -0.2855,
     0.0051
   ],
   "bbox_max_m": [
-    0.6617,
+    0.6917,
     0.1914,
     1.9662
   ],
@@ -41,12 +41,12 @@
     "skinning": "rigid per-part"
   },
   "tpose_selfcheck": {
-    "arm_angle_deg_L": 3.276,
-    "arm_angle_deg_R": 3.276,
+    "arm_angle_deg_L": 3.121,
+    "arm_angle_deg_R": 3.121,
     "pass": true
   },
   "deformation_selftest": {
-    "hand_moved_m": 0.3315,
+    "hand_moved_m": 0.3544,
     "rest_of_body_drift_m": 0.0,
     "hand_verts": 2980,
     "pass": true
@@ -59,8 +59,8 @@
         "view": "front",
         "file": "mizuchi-front.png",
         "frame_extent": [
-          0.264,
-          0.736,
+          0.253,
+          0.747,
           0.182,
           0.891
         ]
@@ -69,8 +69,8 @@
         "view": "three-quarter",
         "file": "mizuchi-three-quarter.png",
         "frame_extent": [
-          0.331,
-          0.707,
+          0.324,
+          0.717,
           0.193,
           0.905
         ]
@@ -79,8 +79,8 @@
         "view": "back",
         "file": "mizuchi-back.png",
         "frame_extent": [
-          0.264,
-          0.736,
+          0.253,
+          0.747,
           0.19,
           0.89
         ]
