@@ -29,8 +29,8 @@ test_filter_strips_unsafe_chars (test_timeline.TimelineTest.test_filter_strips_u
 test_shots_cover_all_frames_without_gaps (test_timeline.TimelineTest.test_shots_cover_all_frames_without_gaps) ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 0.001s
+Ran 16 tests in 0.002s
 
 OK (skipped=3)
 Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
-T-pose self-check failed: {'arm_angle_deg_L': 43.086, 'arm_angle_deg_R': 43.086, 'pass': False}
+T-pose self-check failed: {'body_vertex_count': 174746, 'arm_angle_deg_L': 43.086, 'arm_diag_L': {'reach': 1.3273, 'root_n': 10819, 'hand_n': 9358, 'root_xyz': [0.7967, -0.0047, 0.8865], 'hand_xyz': [1.2228, -0.0025, 1.2851], 'root_z_range': [-0.114, 2.0287], 'hand_z_range': [0.786, 1.7821]}, 'arm_angle_deg_R': 43.086, 'arm_diag_R': {'reach': 1.3273, 'root_n': 10819, 'hand_n': 9358, 'root_xyz': [-0.7966, -0.0047, 0.8865], 'hand_xyz': [-1.2228, -0.0025, 1.2851], 'root_z_range': [-0.114, 2.0287], 'hand_z_range': [0.786, 1.7821]}, 'pass': False}
