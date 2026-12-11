@@ -27,7 +27,7 @@ EXPECTED_PARTS = {
     "lizard_warrior": ["Body", "Arms", "Dagger_L", "Dagger_R"],
     "lizard_refined": ["Body", "Armour", "Loincloth", "Dagger_L", "Dagger_R"],
     "snow_buddy": ["Body", "Head", "Eye_L", "Eye_R", "Mouth", "Tongue", "CoolRim_L", "CoolRim_R"],
-    "mizuchi": ["Head", "Neck", "BlackBodice", "CrimsonFrontPanel", "GoldObi", "HairCap", "Ahoge", "KanzashiPin", "EmeraldIris_L", "EmeraldIris_R", "SidePonytail_0", "SidePonytail_3", "Boot_L", "Boot_R", "Hand_L", "Hand_R"],
+    "mizuchi": ["ContinuousBody", "BlackBodice", "CrimsonFrontPanel", "GoldObi", "HairCap", "Ahoge", "KanzashiPin", "EmeraldIris_L", "EmeraldIris_R", "SidePonytail_0", "SidePonytail_3", "Boot_L", "Boot_R"],
 }
 # max arm thickness / height; gorilla arms measure ~0.15 H in the reference plus fur tufts
 LIMB_RATIO = {"chibi_humanoid": 0.15, "clay_chibi": 0.15, "gorilla": 0.22, "round_buddy": 0.15, "snow_buddy": 0.15, "lizard_refined": 0.15, "lizard_warrior": 0.15, "mizuchi": 0.18}

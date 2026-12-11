@@ -6,6 +6,7 @@ This is the first-pass base model; fan, fine fabric detail, and secondary
 motion are intentionally left for later refinement.
 """
 import math
+import bpy
 
 
 HEIGHT = 1.72
@@ -41,6 +42,58 @@ def bones():
     return b
 
 
+
+def continuous_body(skin):
+    """Create one watertight, softly blended adult body surface with metaballs."""
+    mb = bpy.data.metaballs.new("Mizuchi_ContinuousBody_Field")
+    mb.resolution = 0.012
+    mb.render_resolution = 0.01
+    mb.threshold = 0.62
+    ob = bpy.data.objects.new("Mizuchi_ContinuousBody_Field", mb)
+    bpy.context.scene.collection.objects.link(ob)
+
+    # Each tuple is (center, ellipsoid radii). Overlapping fields fuse into one surface.
+    forms = [
+        ((0, 0.012, 0.91), (0.145, 0.105, 0.115)),  # pelvis
+        ((0, 0.012, 1.005), (0.125, 0.092, 0.13)), # waist
+        ((0, 0.012, 1.145), (0.17, 0.112, 0.19)),  # abdomen/ribcage
+        ((0, 0.012, 1.265), (0.19, 0.108, 0.105)), # upper chest
+        ((0, 0.005, 1.365), (0.065, 0.065, 0.12)), # neck
+        ((0, 0.0, 1.535), (0.145, 0.12, 0.17)),    # head
+    ]
+    for sign in (1, -1):
+        forms += [
+            ((0.155*sign, 0.008, 1.285), (0.105, 0.095, 0.10)), # shoulder
+            ((0.245*sign, 0.0, 1.285), (0.075, 0.073, 0.075)),
+            ((0.335*sign, 0.0, 1.285), (0.064, 0.064, 0.064)), # upper arm
+            ((0.425*sign, 0.0, 1.285), (0.061, 0.061, 0.061)),
+            ((0.515*sign, 0.0, 1.285), (0.052, 0.054, 0.054)), # forearm
+            ((0.595*sign, 0.0, 1.285), (0.047, 0.05, 0.05)),
+            ((0.655*sign, -0.006, 1.285), (0.063, 0.055, 0.045)), # hand mass
+            ((0.105*sign, 0.0, 0.755), (0.095, 0.09, 0.19)),  # thigh
+            ((0.105*sign, 0.0, 0.59), (0.079, 0.075, 0.16)),
+            ((0.105*sign, 0.0, 0.425), (0.062, 0.063, 0.16)), # knee
+            ((0.105*sign, 0.0, 0.275), (0.057, 0.06, 0.16)),  # calf
+            ((0.105*sign, -0.045, 0.115), (0.06, 0.075, 0.105)), # ankle/foot bridge
+        ]
+    for center, radii in forms:
+        e = mb.elements.new()
+        e.co = center
+        e.radius = 1.0
+        e.size_x, e.size_y, e.size_z = radii
+    bpy.context.view_layer.objects.active = ob
+    ob.select_set(True)
+    bpy.ops.object.convert(target="MESH")
+    body = bpy.context.object
+    body.name = "ContinuousBody"
+    body.data.name = "ContinuousBody_Mesh"
+    for poly in body.data.polygons:
+        poly.use_smooth = True
+    body.data.materials.append(skin)
+    body["bone"] = ""  # shared blended weights across the connected surface
+    return body
+
+
 def build(a, material, part):
     """Build Mizuchi from smooth separate meshes, each assigned to a rig bone."""
     mats = {
@@ -55,7 +108,7 @@ def build(a, material, part):
         "fang": material("Mizuchi_Fangs", "#FFF8E8", 0.22),
         "shoe": material("Mizuchi_Shoes", "#171319", 0.4),
     }
-    P = []
+    P = [continuous_body(mats["skin"])]
 
     def add(name, kind, size, loc, mat, bone, **kw):
         P.append(part(name, kind, size, loc, mat, bone, **kw))
@@ -68,12 +121,6 @@ def build(a, material, part):
         add(f"BootSole_{side}", "cube", (0.137, 0.24, 0.026),
             (HIP_X * sign, -0.045, 0.018), mats["gold"], f"foot.{side}",
             bevel=0.008, subsurf=1)
-        add(f"LowerLeg_{side}", "cyl", (0.105, 0.105, 0.39),
-            (HIP_X * sign, 0, 0.285), mats["skin"], f"shin.{side}",
-            taper=0.82, bevel=0.025, subsurf=1)
-        add(f"UpperLeg_{side}", "sphere", (0.255, 0.205, 0.47),
-            (HIP_X * sign, 0, 0.705), mats["skin"], f"thigh.{side}",
-            subsurf=1)
         # Deep-crimson skirt panels over the upper thighs.
         add(f"SkirtPanel_{side}", "sphere", (0.17, 0.205, 0.255),
             (0.105 * sign, -0.006, 0.91), mats["crimson"], "pelvis",
@@ -83,10 +130,6 @@ def build(a, material, part):
             bevel=0.008, subsurf=1)
 
     # Torso silhouette and fitted black/crimson Japanese-inspired fantasy outfit.
-    add("WaistBody", "sphere", (0.30, 0.185, 0.20), (0, 0.015, 0.99),
-        mats["skin"], "spine", subsurf=1)
-    add("TorsoBody", "sphere", (0.365, 0.205, 0.34), (0, 0.012, 1.17),
-        mats["skin"], "spine", subsurf=1)
     add("BlackBodice", "sphere", (0.375, 0.222, 0.335), (0, -0.004, 1.17),
         mats["black"], "spine", subsurf=1)
     add("CrimsonFrontPanel", "cube", (0.115, 0.025, 0.30), (0, -0.224, 1.17),
@@ -101,50 +144,46 @@ def build(a, material, part):
         mats["black"], "neck", bevel=0.01, subsurf=1)
 
     # Neck and head: smaller adult-anime head, not the oversized test-chibi head.
-    add("Neck", "cyl", (0.105, 0.105, 0.13), (0, 0, 1.385),
-        mats["skin"], "neck", bevel=0.018, subsurf=1)
-    add("Head", "sphere", (0.285, 0.245, 0.335), (0, 0, 1.535),
-        mats["skin"], "head", segments=40, subsurf=1)
     for side, sign in (("L", 1), ("R", -1)):
-        add(f"Ear_{side}", "sphere", (0.052, 0.065, 0.085),
-            (0.276 * sign, -0.005, 1.535), mats["skin"], "head", subsurf=1)
-        add(f"EyeWhite_{side}", "sphere", (0.078, 0.034, 0.095),
-            (0.105 * sign, -0.226, 1.555), mats["white"], "head", subsurf=1)
-        add(f"EmeraldIris_{side}", "sphere", (0.043, 0.022, 0.061),
-            (0.105 * sign, -0.253, 1.55), mats["emerald"], "head", subsurf=1)
-        add(f"Pupil_{side}", "sphere", (0.019, 0.012, 0.039),
-            (0.105 * sign, -0.271, 1.55), mats["black"], "head", subsurf=1)
-        add(f"EyeGlint_{side}", "sphere", (0.012, 0.009, 0.015),
-            (0.092 * sign, -0.281, 1.58), mats["white"], "head")
-        add(f"Brow_{side}", "sphere", (0.082, 0.018, 0.018),
-            (0.105 * sign, -0.225, 1.665), mats["hair"], "head")
-    add("Nose", "sphere", (0.027, 0.027, 0.035), (0, -0.247, 1.505),
+        add(f"Ear_{side}", "sphere", (0.032, 0.045, 0.055),
+            (0.139 * sign, -0.002, 1.535), mats["skin"], "head", subsurf=1)
+        add(f"EyeWhite_{side}", "sphere", (0.043, 0.022, 0.052),
+            (0.052 * sign, -0.108, 1.565), mats["white"], "head", subsurf=1)
+        add(f"EmeraldIris_{side}", "sphere", (0.025, 0.012, 0.036),
+            (0.052 * sign, -0.126, 1.562), mats["emerald"], "head", subsurf=1)
+        add(f"Pupil_{side}", "sphere", (0.011, 0.008, 0.025),
+            (0.052 * sign, -0.137, 1.562), mats["black"], "head", subsurf=1)
+        add(f"EyeGlint_{side}", "sphere", (0.007, 0.006, 0.009),
+            (0.044 * sign, -0.144, 1.579), mats["white"], "head")
+        add(f"Brow_{side}", "sphere", (0.05, 0.012, 0.012),
+            (0.052 * sign, -0.105, 1.625), mats["hair"], "head")
+    add("Nose", "sphere", (0.014, 0.014, 0.018), (0, -0.12, 1.515),
         mats["skin"], "head")
-    add("Mouth", "sphere", (0.075, 0.018, 0.025), (0, -0.239, 1.445),
+    add("Mouth", "sphere", (0.042, 0.01, 0.014), (0, -0.113, 1.475),
         mats["mouth"], "head")
     # Small visible upper fangs, subtle rather than exaggerated.
-    add("Fang_L", "cone", (0.018, 0.016, 0.035), (-0.035, -0.258, 1.455),
+    add("Fang_L", "cone", (0.009, 0.008, 0.022), (-0.02, -0.122, 1.481),
         mats["fang"], "head")
-    add("Fang_R", "cone", (0.018, 0.016, 0.035), (0.035, -0.258, 1.455),
+    add("Fang_R", "cone", (0.009, 0.008, 0.022), (0.02, -0.122, 1.481),
         mats["fang"], "head")
 
     # Glossy black hair cap, side-swept bangs, ahoge, and long left side ponytail.
-    add("HairCap", "sphere", (0.305, 0.263, 0.355), (0, 0.015, 1.59),
+    add("HairCap", "sphere", (0.16, 0.145, 0.18), (0, 0.012, 1.625),
         mats["hair"], "head", cut=lambda c: c.z < -0.02 - 0.42 * c.y,
         solidify=0.018, subsurf=1, segments=40)
-    add("Bang_L", "sphere", (0.19, 0.055, 0.105), (-0.105, -0.232, 1.685),
+    add("Bang_L", "sphere", (0.105, 0.035, 0.055), (-0.055, -0.105, 1.68),
         mats["hair"], "head", rot=(0, 0, -12), subsurf=1)
-    add("Bang_R", "sphere", (0.17, 0.055, 0.09), (0.095, -0.235, 1.69),
+    add("Bang_R", "sphere", (0.095, 0.035, 0.05), (0.052, -0.105, 1.68),
         mats["hair"], "head", rot=(0, 0, 10), subsurf=1)
-    add("Ahoge", "cone", (0.045, 0.045, 0.17), (-0.015, -0.005, 1.91),
+    add("Ahoge", "cone", (0.025, 0.025, 0.09), (-0.008, -0.005, 1.80),
         mats["hair"], "head", rot=(0, -13, 5), subsurf=1)
     # Diagonal half-up braid: a curved row of dark braid beads crossing the crown.
     for i in range(7):
         t = i / 6.0
-        x = -0.22 + 0.44 * t
-        y = -0.105 + 0.035 * t
-        z = 1.79 - 0.055 * t
-        add(f"HalfUpBraid_{i}", "sphere", (0.055, 0.052, 0.045),
+        x = -0.12 + 0.24 * t
+        y = -0.055 + 0.018 * t
+        z = 1.72 - 0.025 * t
+        add(f"HalfUpBraid_{i}", "sphere", (0.03, 0.028, 0.025),
             (x, y, z), mats["hair"], "head", rot=(0, 0, 24), subsurf=1)
     # Long side ponytail falls behind the left shoulder; overlapping tapered locks.
     pony = [
@@ -173,17 +212,5 @@ def build(a, material, part):
         add(f"SleeveCuff_{side}", "cyl", (0.115, 0.125, 0.035),
             (0.405 * sign, 0, SHOULDER_Z), mats["crimson"],
             f"upper_arm.{side}", rot=(0, 90, 0), bevel=0.012, subsurf=1)
-        add(f"UpperArm_{side}", "cyl", (0.105, 0.105, 0.205),
-            (0.30 * sign, 0, SHOULDER_Z), mats["skin"],
-            f"upper_arm.{side}", rot=(0, 90, 0), bevel=0.025, subsurf=1, segments=24)
-        add(f"Forearm_{side}", "cyl", (0.078, 0.078, 0.19),
-            (0.49 * sign, 0, SHOULDER_Z), mats["skin"],
-            f"forearm.{side}", rot=(0, 90, 0), bevel=0.02, subsurf=1, segments=24)
-        add(f"Hand_{side}", "sphere", (0.095, 0.075, 0.075),
-            (0.645 * sign, 0, SHOULDER_Z), mats["skin"],
-            f"hand.{side}", subsurf=1)
-        add(f"Thumb_{side}", "sphere", (0.045, 0.035, 0.04),
-            (0.62 * sign, -0.045, SHOULDER_Z - 0.025), mats["skin"],
-            f"hand.{side}", subsurf=1)
 
     return P
