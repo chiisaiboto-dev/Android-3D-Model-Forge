@@ -1,0 +1,815 @@
+Blender 4.2.3 LTS
+	build date: 2024-10-14
+	build time: 23:31:34
+	build commit date: 2024-10-14
+	build commit time: 15:20
+	build hash: 0e22e4fcea03
+	build branch: blender-v4.2-release
+	build platform: Linux
+	build type: Release
+	build c flags:  -Wall -Werror=implicit-function-declaration -Wstrict-prototypes -Werror=return-type -Werror=vla -Wmissing-prototypes -Wno-char-subscripts -Wno-unknown-pragmas -Wpointer-arith -Wunused-parameter -Wwrite-strings -Wlogical-op -Wundef -Winit-self -Wmissing-include-dirs -Wno-div-by-zero -Wtype-limits -Wformat-signedness -Wrestrict -Wno-stringop-overread -Wno-stringop-overflow -Wnonnull -Wabsolute-value -Wuninitialized -Wredundant-decls -Wshadow -Wimplicit-fallthrough=5 -Wno-error=unused-but-set-variable  -march=x86-64-v2 -std=gnu11 -pipe -fPIC -funsigned-char -fno-strict-aliasing -ffp-contract=off  
+	build c++ flags:  -Wuninitialized -Wredundant-decls -Wall -Wno-invalid-offsetof -Wno-sign-compare -Wlogical-op -Winit-self -Wmissing-include-dirs -Wno-div-by-zero -Wtype-limits -Werror=return-type -Wno-char-subscripts -Wno-unknown-pragmas -Wpointer-arith -Wunused-parameter -Wwrite-strings -Wundef -Wcomma-subscript -Wformat-signedness -Wrestrict -Wno-suggest-override -Wuninitialized -Wno-stringop-overread -Wno-stringop-overflow -Wimplicit-fallthrough=5 -Wundef -Wmissing-declarations  -march=x86-64-v2 -pipe -fPIC -funsigned-char -fno-strict-aliasing -ffp-contract=off  
+	build link flags:  -Wl,--version-script='/home/blender/git/blender-v420/blender.git/source/creator/symbols_unix.map'
+	build system: CMake
+test_mizuchi_script_builds_only_mizuchi (test_changed_models.TestChangedModels.test_mizuchi_script_builds_only_mizuchi) ... ok
+test_own_script_builds_only_that_model (test_changed_models.TestChangedModels.test_own_script_builds_only_that_model) ... ok
+test_reference_images_count_as_own_files (test_changed_models.TestChangedModels.test_reference_images_count_as_own_files) ... ok
+test_shared_code_alone_builds_nothing (test_changed_models.TestChangedModels.test_shared_code_alone_builds_nothing) ... ok
+test_tags (test_changed_models.TestChangedModels.test_tags) ... ok
+test_missing_material_counted (test_glb_inspect.TestGLBInspect.test_missing_material_counted) ... ok
+test_rejects_bad_magic (test_glb_inspect.TestGLBInspect.test_rejects_bad_magic) ... ok
+test_rejects_length_mismatch (test_glb_inspect.TestGLBInspect.test_rejects_length_mismatch) ... ok
+test_report_renders (test_glb_inspect.TestGLBInspect.test_report_renders) ... ok
+test_valid_triangle (test_glb_inspect.TestGLBInspect.test_valid_triangle) ... ok
+test_boundary_is_closed (test_hull.TestHull.test_boundary_is_closed) ... skipped 'numpy not installed'
+test_disc_masks_carve_a_ball (test_hull.TestHull.test_disc_masks_carve_a_ball) ... skipped 'numpy not installed'
+test_limb_depth_follows_its_thickness (test_hull.TestHull.test_limb_depth_follows_its_thickness) ... skipped 'numpy not installed'
+test_captions_deterministic_and_ordered (test_timeline.TimelineTest.test_captions_deterministic_and_ordered) ... ok
+test_filter_strips_unsafe_chars (test_timeline.TimelineTest.test_filter_strips_unsafe_chars) ... ok
+test_shots_cover_all_frames_without_gaps (test_timeline.TimelineTest.test_shots_cover_all_frames_without_gaps) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.002s
+
+OK (skipped=3)
+11:42:27 | INFO: Starting glTF 2.0 export
+11:42:27 | INFO: Extracting primitive: Ahoge
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Bang_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Bang_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: BlackBodice
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Boot_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Boot_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: BootSole_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: BootSole_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Brow_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Brow_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: CollarBlack
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: CollarGold
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: CrimsonFrontPanel
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Ear_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Ear_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: EmeraldIris_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: EmeraldIris_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: EyeGlint_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: EyeGlint_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: EyeWhite_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: EyeWhite_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Fang_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Fang_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Forearm_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Forearm_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: GoldObi
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: HairCap
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: HalfUpBraid_0
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: HalfUpBraid_1
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: HalfUpBraid_2
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: HalfUpBraid_3
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: HalfUpBraid_4
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: HalfUpBraid_5
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: HalfUpBraid_6
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Hand_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Hand_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Head
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: KanzashiGem
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: KanzashiPin
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: KimonoSleeve_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: KimonoSleeve_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: LowerLeg_L
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: LowerLeg_R
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Mouth
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Neck
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Nose
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: ObiCrimsonInset
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: PonytailTie
+11:42:27 | INFO: Primitives created: 1
+11:42:27 | INFO: Extracting primitive: Pupil_L
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: Pupil_R
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SidePonytail_0
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SidePonytail_1
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SidePonytail_2
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SidePonytail_3
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SkirtGoldTrim_L
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SkirtGoldTrim_R
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SkirtPanel_L
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SkirtPanel_R
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SleeveCuff_L
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: SleeveCuff_R
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: Thumb_L
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: Thumb_R
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: TorsoBody
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: UpperArm_L
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: UpperArm_R
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: UpperLeg_L
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: UpperLeg_R
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Extracting primitive: WaistBody
+11:42:28 | INFO: Primitives created: 1
+11:42:28 | INFO: Finished glTF 2.0 export in 0.4677577018737793 s
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+Fra:1 Mem:45.31M (Peak 45.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Boot_L
+Fra:1 Mem:45.31M (Peak 45.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BootSole_L
+Fra:1 Mem:45.41M (Peak 45.41M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | LowerLeg_L
+Fra:1 Mem:45.41M (Peak 45.41M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperLeg_L
+Fra:1 Mem:45.66M (Peak 45.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtPanel_L
+Fra:1 Mem:45.72M (Peak 45.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtGoldTrim_L
+Fra:1 Mem:45.74M (Peak 45.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Floor
+Fra:1 Mem:45.77M (Peak 45.77M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Thumb_R
+Fra:1 Mem:45.97M (Peak 45.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Boot_R
+Fra:1 Mem:45.99M (Peak 45.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BootSole_R
+Fra:1 Mem:46.10M (Peak 46.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | LowerLeg_R
+Fra:1 Mem:46.13M (Peak 46.13M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperLeg_R
+Fra:1 Mem:46.20M (Peak 46.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hand_R
+Fra:1 Mem:46.49M (Peak 46.49M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtPanel_R
+Fra:1 Mem:46.71M (Peak 46.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Forearm_R
+Fra:1 Mem:46.79M (Peak 46.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtGoldTrim_R
+Fra:1 Mem:46.89M (Peak 46.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperArm_R
+Fra:1 Mem:46.98M (Peak 46.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WaistBody
+Fra:1 Mem:47.05M (Peak 47.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TorsoBody
+Fra:1 Mem:47.07M (Peak 47.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SleeveCuff_R
+Fra:1 Mem:47.42M (Peak 47.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KimonoSleeve_R
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BlackBodice
+Fra:1 Mem:47.65M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Thumb_L
+Fra:1 Mem:47.84M (Peak 47.84M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GoldObi
+Fra:1 Mem:48.06M (Peak 48.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ObiCrimsonInset
+Fra:1 Mem:48.15M (Peak 48.15M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CollarGold
+Fra:1 Mem:48.25M (Peak 48.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CollarBlack
+Fra:1 Mem:48.34M (Peak 48.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Neck
+Fra:1 Mem:48.42M (Peak 48.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Head
+Fra:1 Mem:48.79M (Peak 48.79M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ear_L
+Fra:1 Mem:49.23M (Peak 49.23M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeWhite_L
+Fra:1 Mem:49.41M (Peak 49.41M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hand_L
+Fra:1 Mem:49.66M (Peak 49.66M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EmeraldIris_L
+Fra:1 Mem:49.83M (Peak 49.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pupil_L
+Fra:1 Mem:49.88M (Peak 49.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Forearm_L
+Fra:1 Mem:50.14M (Peak 50.14M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperArm_L
+Fra:1 Mem:50.22M (Peak 50.22M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SleeveCuff_L
+Fra:1 Mem:50.35M (Peak 50.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeGlint_L
+Fra:1 Mem:50.34M (Peak 50.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KimonoSleeve_L
+Fra:1 Mem:50.54M (Peak 50.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brow_L
+Fra:1 Mem:50.59M (Peak 50.59M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ear_R
+Fra:1 Mem:50.74M (Peak 50.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KanzashiGem
+Fra:1 Mem:51.00M (Peak 51.00M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KanzashiPin
+Fra:1 Mem:51.02M (Peak 51.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeWhite_R
+Fra:1 Mem:51.06M (Peak 51.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PonytailTie
+Fra:1 Mem:51.40M (Peak 51.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_3
+Fra:1 Mem:51.54M (Peak 51.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EmeraldIris_R
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_2
+Fra:1 Mem:51.93M (Peak 51.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pupil_R
+Fra:1 Mem:51.97M (Peak 51.97M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeGlint_R
+Fra:1 Mem:52.18M (Peak 52.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brow_R
+Fra:1 Mem:52.25M (Peak 52.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Nose
+Fra:1 Mem:52.30M (Peak 52.30M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mouth
+Fra:1 Mem:52.34M (Peak 52.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fang_L
+Fra:1 Mem:52.35M (Peak 52.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fang_R
+Fra:1 Mem:52.38M (Peak 52.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HairCap
+Fra:1 Mem:52.50M (Peak 52.50M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bang_L
+Fra:1 Mem:52.77M (Peak 52.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_0
+Fra:1 Mem:53.18M (Peak 53.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_6
+Fra:1 Mem:53.36M (Peak 53.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bang_R
+Fra:1 Mem:53.64M (Peak 53.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ahoge
+Fra:1 Mem:53.62M (Peak 53.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_5
+Fra:1 Mem:53.62M (Peak 53.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_0
+Fra:1 Mem:54.06M (Peak 54.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_1
+Fra:1 Mem:54.27M (Peak 54.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_4
+Fra:1 Mem:54.49M (Peak 54.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_2
+Fra:1 Mem:54.66M (Peak 54.66M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_3
+Fra:1 Mem:54.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:48.27M (Peak 54.91M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:49.17M (Peak 54.91M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:0.91M, Peak:0.91M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:0.91M, Peak:0.91M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:5.63M, Peak:5.63M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.05 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.05 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.05 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.05 | Mem:16.56M, Peak:16.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.05 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.05 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.05 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.05 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Sample 0/48
+Fra:1 Mem:100.88M (Peak 100.88M) | Time:00:00.36 | Remaining:00:14.71 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Sample 1/48
+Fra:1 Mem:120.41M (Peak 149.71M) | Time:00:21.72 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Sample 48/48
+Fra:1 Mem:120.41M (Peak 149.71M) | Time:00:21.73 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Finished
+Saved: '/home/runner/work/Android-3D-Model-Forge/Android-3D-Model-Forge/out/mizuchi-front.png'
+Time: 00:21.79 (Saving: 00:00.06)
+
+Fra:1 Mem:45.31M (Peak 45.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Boot_L
+Fra:1 Mem:45.31M (Peak 45.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | LowerLeg_L
+Fra:1 Mem:45.49M (Peak 45.49M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperLeg_L
+Fra:1 Mem:45.49M (Peak 45.49M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtPanel_L
+Fra:1 Mem:45.57M (Peak 45.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtGoldTrim_L
+Fra:1 Mem:45.92M (Peak 45.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Floor
+Fra:1 Mem:45.92M (Peak 45.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Thumb_R
+Fra:1 Mem:45.95M (Peak 45.95M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Boot_R
+Fra:1 Mem:46.22M (Peak 46.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BootSole_R
+Fra:1 Mem:46.21M (Peak 46.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | LowerLeg_R
+Fra:1 Mem:46.23M (Peak 46.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperLeg_R
+Fra:1 Mem:46.37M (Peak 46.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtPanel_R
+Fra:1 Mem:46.38M (Peak 46.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hand_R
+Fra:1 Mem:46.80M (Peak 46.80M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtGoldTrim_R
+Fra:1 Mem:46.96M (Peak 46.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WaistBody
+Fra:1 Mem:46.98M (Peak 46.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Forearm_R
+Fra:1 Mem:47.19M (Peak 47.19M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TorsoBody
+Fra:1 Mem:47.26M (Peak 47.26M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperArm_R
+Fra:1 Mem:47.50M (Peak 47.50M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BlackBodice
+Fra:1 Mem:47.63M (Peak 47.63M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SleeveCuff_R
+Fra:1 Mem:47.75M (Peak 47.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CrimsonFrontPanel
+Fra:1 Mem:47.81M (Peak 47.81M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KimonoSleeve_R
+Fra:1 Mem:47.81M (Peak 47.81M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GoldObi
+Fra:1 Mem:47.86M (Peak 47.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ObiCrimsonInset
+Fra:1 Mem:48.13M (Peak 48.13M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CollarGold
+Fra:1 Mem:48.27M (Peak 48.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CollarBlack
+Fra:1 Mem:48.26M (Peak 48.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Thumb_L
+Fra:1 Mem:48.46M (Peak 48.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Neck
+Fra:1 Mem:48.60M (Peak 48.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Head
+Fra:1 Mem:48.69M (Peak 48.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ear_L
+Fra:1 Mem:49.12M (Peak 49.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hand_L
+Fra:1 Mem:49.41M (Peak 49.41M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeWhite_L
+Fra:1 Mem:49.56M (Peak 49.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Forearm_L
+Fra:1 Mem:49.70M (Peak 49.70M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperArm_L
+Fra:1 Mem:49.98M (Peak 49.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SleeveCuff_L
+Fra:1 Mem:50.00M (Peak 50.00M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EmeraldIris_L
+Fra:1 Mem:50.01M (Peak 50.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pupil_L
+Fra:1 Mem:50.05M (Peak 50.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeGlint_L
+Fra:1 Mem:50.32M (Peak 50.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KimonoSleeve_L
+Fra:1 Mem:50.52M (Peak 50.52M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brow_L
+Fra:1 Mem:50.63M (Peak 50.63M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ear_R
+Fra:1 Mem:50.71M (Peak 50.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeWhite_R
+Fra:1 Mem:50.81M (Peak 50.81M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EmeraldIris_R
+Fra:1 Mem:51.08M (Peak 51.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KanzashiGem
+Fra:1 Mem:51.33M (Peak 51.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pupil_R
+Fra:1 Mem:51.51M (Peak 51.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeGlint_R
+Fra:1 Mem:51.58M (Peak 51.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KanzashiPin
+Fra:1 Mem:51.61M (Peak 51.61M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brow_R
+Fra:1 Mem:51.64M (Peak 51.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Nose
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PonytailTie
+Fra:1 Mem:51.80M (Peak 51.80M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mouth
+Fra:1 Mem:51.90M (Peak 51.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fang_L
+Fra:1 Mem:51.91M (Peak 51.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fang_R
+Fra:1 Mem:51.93M (Peak 51.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HairCap
+Fra:1 Mem:51.93M (Peak 51.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bang_R
+Fra:1 Mem:52.68M (Peak 52.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_3
+Fra:1 Mem:52.88M (Peak 52.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ahoge
+Fra:1 Mem:52.98M (Peak 52.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_0
+Fra:1 Mem:53.01M (Peak 53.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_1
+Fra:1 Mem:53.32M (Peak 53.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_2
+Fra:1 Mem:53.60M (Peak 53.60M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_2
+Fra:1 Mem:53.62M (Peak 53.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_3
+Fra:1 Mem:53.96M (Peak 53.96M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_4
+Fra:1 Mem:54.09M (Peak 54.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_1
+Fra:1 Mem:54.29M (Peak 54.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_5
+Fra:1 Mem:54.31M (Peak 54.31M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_6
+Fra:1 Mem:54.62M (Peak 54.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_0
+Fra:1 Mem:54.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:48.27M (Peak 54.91M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:49.17M (Peak 54.91M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:0.91M, Peak:0.91M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:0.91M, Peak:0.91M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:5.63M, Peak:5.63M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.03 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.03 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Sample 0/48
+Fra:1 Mem:100.88M (Peak 100.88M) | Time:00:00.39 | Remaining:00:16.57 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Sample 1/48
+Fra:1 Mem:120.41M (Peak 149.71M) | Time:00:22.62 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Sample 48/48
+Fra:1 Mem:120.41M (Peak 149.71M) | Time:00:22.62 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Finished
+Saved: '/home/runner/work/Android-3D-Model-Forge/Android-3D-Model-Forge/out/mizuchi-three-quarter.png'
+Time: 00:22.68 (Saving: 00:00.05)
+
+Fra:1 Mem:45.31M (Peak 45.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Boot_L
+Fra:1 Mem:45.31M (Peak 45.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | LowerLeg_L
+Fra:1 Mem:45.48M (Peak 45.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperLeg_L
+Fra:1 Mem:45.52M (Peak 45.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtPanel_L
+Fra:1 Mem:45.66M (Peak 45.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtGoldTrim_L
+Fra:1 Mem:45.91M (Peak 45.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Boot_R
+Fra:1 Mem:45.96M (Peak 45.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Floor
+Fra:1 Mem:46.00M (Peak 46.00M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Thumb_R
+Fra:1 Mem:46.09M (Peak 46.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BootSole_R
+Fra:1 Mem:46.08M (Peak 46.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | LowerLeg_R
+Fra:1 Mem:46.21M (Peak 46.21M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperLeg_R
+Fra:1 Mem:46.46M (Peak 46.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtPanel_R
+Fra:1 Mem:46.70M (Peak 46.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SkirtGoldTrim_R
+Fra:1 Mem:46.74M (Peak 46.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WaistBody
+Fra:1 Mem:46.80M (Peak 46.80M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hand_R
+Fra:1 Mem:46.92M (Peak 46.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TorsoBody
+Fra:1 Mem:47.28M (Peak 47.28M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BlackBodice
+Fra:1 Mem:47.53M (Peak 47.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CrimsonFrontPanel
+Fra:1 Mem:47.54M (Peak 47.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GoldObi
+Fra:1 Mem:47.54M (Peak 47.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Forearm_R
+Fra:1 Mem:47.76M (Peak 47.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ObiCrimsonInset
+Fra:1 Mem:47.83M (Peak 47.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | CollarBlack
+Fra:1 Mem:47.85M (Peak 47.85M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperArm_R
+Fra:1 Mem:48.06M (Peak 48.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Neck
+Fra:1 Mem:48.16M (Peak 48.16M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Head
+Fra:1 Mem:48.26M (Peak 48.26M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SleeveCuff_R
+Fra:1 Mem:48.62M (Peak 48.62M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ear_L
+Fra:1 Mem:48.83M (Peak 48.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KimonoSleeve_R
+Fra:1 Mem:48.87M (Peak 48.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeWhite_L
+Fra:1 Mem:49.24M (Peak 49.24M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EmeraldIris_L
+Fra:1 Mem:49.46M (Peak 49.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pupil_L
+Fra:1 Mem:49.47M (Peak 49.47M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Thumb_L
+Fra:1 Mem:49.84M (Peak 49.84M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeGlint_L
+Fra:1 Mem:49.95M (Peak 49.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brow_L
+Fra:1 Mem:49.98M (Peak 49.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ear_R
+Fra:1 Mem:50.05M (Peak 50.05M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hand_L
+Fra:1 Mem:50.16M (Peak 50.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeWhite_R
+Fra:1 Mem:50.28M (Peak 50.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EmeraldIris_R
+Fra:1 Mem:50.73M (Peak 50.73M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pupil_R
+Fra:1 Mem:50.77M (Peak 50.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Forearm_L
+Fra:1 Mem:50.83M (Peak 50.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | EyeGlint_R
+Fra:1 Mem:51.04M (Peak 51.04M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brow_R
+Fra:1 Mem:51.07M (Peak 51.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Nose
+Fra:1 Mem:51.11M (Peak 51.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | UpperArm_L
+Fra:1 Mem:51.18M (Peak 51.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Mouth
+Fra:1 Mem:51.26M (Peak 51.26M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fang_L
+Fra:1 Mem:51.31M (Peak 51.31M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fang_R
+Fra:1 Mem:51.32M (Peak 51.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HairCap
+Fra:1 Mem:51.39M (Peak 51.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bang_L
+Fra:1 Mem:51.44M (Peak 51.44M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SleeveCuff_L
+Fra:1 Mem:51.48M (Peak 51.48M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bang_R
+Fra:1 Mem:52.09M (Peak 52.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KimonoSleeve_L
+Fra:1 Mem:52.36M (Peak 52.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ahoge
+Fra:1 Mem:52.37M (Peak 52.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_0
+Fra:1 Mem:52.43M (Peak 52.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_1
+Fra:1 Mem:52.72M (Peak 52.72M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KanzashiGem
+Fra:1 Mem:52.99M (Peak 52.99M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_2
+Fra:1 Mem:52.99M (Peak 52.99M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_4
+Fra:1 Mem:53.34M (Peak 53.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KanzashiPin
+Fra:1 Mem:53.54M (Peak 53.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_5
+Fra:1 Mem:53.53M (Peak 53.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PonytailTie
+Fra:1 Mem:53.90M (Peak 53.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HalfUpBraid_6
+Fra:1 Mem:54.14M (Peak 54.14M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_3
+Fra:1 Mem:54.18M (Peak 54.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_0
+Fra:1 Mem:54.31M (Peak 54.31M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_1
+Fra:1 Mem:54.60M (Peak 54.60M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SidePonytail_2
+Fra:1 Mem:54.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:45.81M (Peak 54.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:45.90M (Peak 54.91M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:45.91M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:48.27M (Peak 54.91M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:49.17M (Peak 54.91M) | Time:00:00.01 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:0.91M, Peak:0.91M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:0.91M, Peak:0.91M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.02 | Mem:5.63M, Peak:5.63M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.04 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:49.16M (Peak 54.91M) | Time:00:00.04 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:11.25M, Peak:15.97M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.56M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:54.47M (Peak 54.91M) | Time:00:00.04 | Mem:16.64M, Peak:16.64M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.56M, Peak:16.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:54.48M (Peak 54.91M) | Time:00:00.04 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Sample 0/48
+Fra:1 Mem:100.88M (Peak 100.88M) | Time:00:00.32 | Remaining:00:13.38 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Sample 1/48
+Fra:1 Mem:120.41M (Peak 149.71M) | Time:00:19.61 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Sample 48/48
+Fra:1 Mem:120.41M (Peak 149.71M) | Time:00:19.61 | Mem:63.03M, Peak:63.03M | Scene, ViewLayer | Finished
+Saved: '/home/runner/work/Android-3D-Model-Forge/Android-3D-Model-Forge/out/mizuchi-back.png'
+Time: 00:19.67 (Saving: 00:00.05)
+
+INFO Draco mesh compression is available, use library at /home/runner/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+Info: Saved "mizuchi.blend"
+{
+  "generator": "mizuchi",
+  "generator_version": "0.2.0",
+  "blender": "4.2.3 LTS",
+  "name": "Mizuchi",
+  "slug": "mizuchi",
+  "colors": {
+    "skin": "default",
+    "hair": "default",
+    "shirt": "#E8553D",
+    "shorts": "#2F4A8A",
+    "shoes": "#F4F1EA"
+  },
+  "parts": 68,
+  "triangles": 154492,
+  "vertices": 77382,
+  "materials": [
+    "Mizuchi_Black_Fabric",
+    "Mizuchi_Deep_Crimson",
+    "Mizuchi_Emerald_Eyes",
+    "Mizuchi_Eye_White",
+    "Mizuchi_Fangs",
+    "Mizuchi_Glossy_Black_Hair",
+    "Mizuchi_Mouth",
+    "Mizuchi_Shoes",
+    "Mizuchi_Skin",
+    "Mizuchi_Warm_Gold"
+  ],
+  "bbox_min_m": [
+    -0.6617,
+    -0.2855,
+    0.0051
+  ],
+  "bbox_max_m": [
+    0.6617,
+    0.1914,
+    1.9662
+  ],
+  "rig": {
+    "bones": 17,
+    "skinning": "rigid per-part"
+  },
+  "tpose_selfcheck": {
+    "arm_angle_deg_L": 3.276,
+    "arm_angle_deg_R": 3.276,
+    "pass": true
+  },
+  "deformation_selftest": {
+    "hand_moved_m": 0.3315,
+    "rest_of_body_drift_m": 0.0,
+    "hand_verts": 2980,
+    "pass": true
+  },
+  "files": {
+    "glb": "mizuchi.glb",
+    "blend": "mizuchi.blend",
+    "previews": [
+      {
+        "view": "front",
+        "file": "mizuchi-front.png",
+        "frame_extent": [
+          0.264,
+          0.736,
+          0.182,
+          0.891
+        ]
+      },
+      {
+        "view": "three-quarter",
+        "file": "mizuchi-three-quarter.png",
+        "frame_extent": [
+          0.331,
+          0.707,
+          0.193,
+          0.905
+        ]
+      },
+      {
+        "view": "back",
+        "file": "mizuchi-back.png",
+        "frame_extent": [
+          0.264,
+          0.736,
+          0.19,
+          0.89
+        ]
+      }
+    ]
+  }
+}
+
+Blender quit
+{
+  "valid": true,
+  "bytes": 4059484,
+  "meshes": 68,
+  "mesh_nodes": [
+    "Ahoge",
+    "Bang_L",
+    "Bang_R",
+    "BlackBodice",
+    "BootSole_L",
+    "BootSole_R",
+    "Boot_L",
+    "Boot_R",
+    "Brow_L",
+    "Brow_R",
+    "CollarBlack",
+    "CollarGold",
+    "CrimsonFrontPanel",
+    "Ear_L",
+    "Ear_R",
+    "EmeraldIris_L",
+    "EmeraldIris_R",
+    "EyeGlint_L",
+    "EyeGlint_R",
+    "EyeWhite_L",
+    "EyeWhite_R",
+    "Fang_L",
+    "Fang_R",
+    "Forearm_L",
+    "Forearm_R",
+    "GoldObi",
+    "HairCap",
+    "HalfUpBraid_0",
+    "HalfUpBraid_1",
+    "HalfUpBraid_2",
+    "HalfUpBraid_3",
+    "HalfUpBraid_4",
+    "HalfUpBraid_5",
+    "HalfUpBraid_6",
+    "Hand_L",
+    "Hand_R",
+    "Head",
+    "KanzashiGem",
+    "KanzashiPin",
+    "KimonoSleeve_L",
+    "KimonoSleeve_R",
+    "LowerLeg_L",
+    "LowerLeg_R",
+    "Mouth",
+    "Neck",
+    "Nose",
+    "ObiCrimsonInset",
+    "PonytailTie",
+    "Pupil_L",
+    "Pupil_R",
+    "SidePonytail_0",
+    "SidePonytail_1",
+    "SidePonytail_2",
+    "SidePonytail_3",
+    "SkirtGoldTrim_L",
+    "SkirtGoldTrim_R",
+    "SkirtPanel_L",
+    "SkirtPanel_R",
+    "SleeveCuff_L",
+    "SleeveCuff_R",
+    "Thumb_L",
+    "Thumb_R",
+    "TorsoBody",
+    "UpperArm_L",
+    "UpperArm_R",
+    "UpperLeg_L",
+    "UpperLeg_R",
+    "WaistBody"
+  ],
+  "vertices": 77382,
+  "triangles": 154492,
+  "materials": [
+    "Mizuchi_Black_Fabric",
+    "Mizuchi_Deep_Crimson",
+    "Mizuchi_Emerald_Eyes",
+    "Mizuchi_Eye_White",
+    "Mizuchi_Fangs",
+    "Mizuchi_Glossy_Black_Hair",
+    "Mizuchi_Mouth",
+    "Mizuchi_Shoes",
+    "Mizuchi_Skin",
+    "Mizuchi_Warm_Gold"
+  ],
+  "primitives_without_material": 0,
+  "skins": 1,
+  "joints": [
+    "foot.L",
+    "foot.R",
+    "forearm.L",
+    "forearm.R",
+    "hand.L",
+    "hand.R",
+    "head",
+    "neck",
+    "pelvis",
+    "root",
+    "shin.L",
+    "shin.R",
+    "spine",
+    "thigh.L",
+    "thigh.R",
+    "upper_arm.L",
+    "upper_arm.R"
+  ],
+  "skinned_primitives": 68,
+  "generator": "Khronos glTF Blender I/O v4.2.70"
+}
+11:43:33 | INFO: Data are loaded, start creating Blender stuff
+11:43:33 | INFO: Blender create Mesh node Ahoge
+11:43:33 | INFO: Blender create Mesh node Bang_L
+11:43:33 | INFO: Blender create Mesh node Bang_R
+11:43:33 | INFO: Blender create Mesh node BlackBodice
+11:43:33 | INFO: Blender create Mesh node Boot_L
+11:43:33 | INFO: Blender create Mesh node Boot_R
+11:43:33 | INFO: Blender create Mesh node BootSole_L
+11:43:33 | INFO: Blender create Mesh node BootSole_R
+11:43:33 | INFO: Blender create Mesh node Brow_L
+11:43:33 | INFO: Blender create Mesh node Brow_R
+11:43:33 | INFO: Blender create Mesh node CollarBlack
+11:43:33 | INFO: Blender create Mesh node CollarGold
+11:43:33 | INFO: Blender create Mesh node CrimsonFrontPanel
+11:43:33 | INFO: Blender create Mesh node Ear_L
+11:43:33 | INFO: Blender create Mesh node Ear_R
+11:43:33 | INFO: Blender create Mesh node EmeraldIris_L
+11:43:33 | INFO: Blender create Mesh node EmeraldIris_R
+11:43:33 | INFO: Blender create Mesh node EyeGlint_L
+11:43:33 | INFO: Blender create Mesh node EyeGlint_R
+11:43:33 | INFO: Blender create Mesh node EyeWhite_L
+11:43:33 | INFO: Blender create Mesh node EyeWhite_R
+11:43:33 | INFO: Blender create Mesh node Fang_L
+11:43:33 | INFO: Blender create Mesh node Fang_R
+11:43:33 | INFO: Blender create Mesh node Forearm_L
+11:43:33 | INFO: Blender create Mesh node Forearm_R
+11:43:33 | INFO: Blender create Mesh node GoldObi
+11:43:33 | INFO: Blender create Mesh node HairCap
+11:43:33 | INFO: Blender create Mesh node HalfUpBraid_0
+11:43:33 | INFO: Blender create Mesh node HalfUpBraid_1
+11:43:33 | INFO: Blender create Mesh node HalfUpBraid_2
+11:43:33 | INFO: Blender create Mesh node HalfUpBraid_3
+11:43:33 | INFO: Blender create Mesh node HalfUpBraid_4
+11:43:33 | INFO: Blender create Mesh node HalfUpBraid_5
+11:43:33 | INFO: Blender create Mesh node HalfUpBraid_6
+11:43:33 | INFO: Blender create Mesh node Hand_L
+11:43:33 | INFO: Blender create Mesh node Hand_R
+11:43:33 | INFO: Blender create Mesh node Head
+11:43:33 | INFO: Blender create Mesh node KanzashiGem
+11:43:33 | INFO: Blender create Mesh node KanzashiPin
+11:43:33 | INFO: Blender create Mesh node KimonoSleeve_L
+11:43:33 | INFO: Blender create Mesh node KimonoSleeve_R
+11:43:33 | INFO: Blender create Mesh node LowerLeg_L
+11:43:33 | INFO: Blender create Mesh node LowerLeg_R
+11:43:33 | INFO: Blender create Mesh node Mouth
+11:43:33 | INFO: Blender create Mesh node Neck
+11:43:33 | INFO: Blender create Mesh node Nose
+11:43:33 | INFO: Blender create Mesh node ObiCrimsonInset
+11:43:33 | INFO: Blender create Mesh node PonytailTie
+11:43:33 | INFO: Blender create Mesh node Pupil_L
+11:43:33 | INFO: Blender create Mesh node Pupil_R
+11:43:33 | INFO: Blender create Mesh node SidePonytail_0
+11:43:33 | INFO: Blender create Mesh node SidePonytail_1
+11:43:33 | INFO: Blender create Mesh node SidePonytail_2
+11:43:33 | INFO: Blender create Mesh node SidePonytail_3
+11:43:33 | INFO: Blender create Mesh node SkirtGoldTrim_L
+11:43:33 | INFO: Blender create Mesh node SkirtGoldTrim_R
+11:43:33 | INFO: Blender create Mesh node SkirtPanel_L
+11:43:33 | INFO: Blender create Mesh node SkirtPanel_R
+11:43:33 | INFO: Blender create Mesh node SleeveCuff_L
+11:43:33 | INFO: Blender create Mesh node SleeveCuff_R
+11:43:33 | INFO: Blender create Mesh node Thumb_L
+11:43:33 | INFO: Blender create Mesh node Thumb_R
+11:43:33 | INFO: Blender create Mesh node TorsoBody
+11:43:33 | INFO: Blender create Mesh node UpperArm_L
+11:43:33 | INFO: Blender create Mesh node UpperArm_R
+11:43:33 | INFO: Blender create Mesh node UpperLeg_L
+11:43:33 | INFO: Blender create Mesh node UpperLeg_R
+11:43:33 | INFO: Blender create Mesh node WaistBody
+11:43:33 | INFO: glTF import finished in 0.40s
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+[PASS] glb_exists_nonempty out/mizuchi.glb
+[PASS] glb_structure_valid 68 meshes, 77382 verts, 154492 tris
+[PASS] materials_present Mizuchi_Black_Fabric, Mizuchi_Deep_Crimson, Mizuchi_Emerald_Eyes, Mizuchi_Eye_White, Mizuchi_Fangs, Mizuchi_Glossy_Black_Hair, Mizuchi_Mouth, Mizuchi_Shoes, Mizuchi_Skin, Mizuchi_Warm_Gold
+[PASS] materials_assigned 0 primitives without material
+[PASS] size_reasonable 4059484 bytes
+[PASS] expected_parts_present 16 parts
+[PASS] geometry_finite 
+[PASS] bbox_nonzero size (1.323, 0.477, 1.961) m
+[PASS] scale_usable height 1.961 m (expected 0.5-3.0)
+[PASS] grounded min z 0.0051
+[PASS] centered center x 0.0000, y -0.0470
+[PASS] upright height 1.961 > depth 0.477
+[PASS] no_degenerate_parts 
+[PASS] geom_tpose_arm_L forearm/hand 2.87 deg from horizontal vs upper arm (max 8.0)
+[PASS] geom_arm_is_limb_L arm band vertical thickness 0.114 m
+[PASS] geom_leg_vertical_L leg centre drift 0.0000 m between lower and upper leg
+[PASS] geom_foot_forward_L foot length 0.240 vs width 0.137, toe at y -0.165
+[PASS] geom_tpose_arm_R forearm/hand 2.87 deg from horizontal vs upper arm (max 8.0)
+[PASS] geom_arm_is_limb_R arm band vertical thickness 0.114 m
+[PASS] geom_leg_vertical_R leg centre drift 0.0000 m between lower and upper leg
+[PASS] geom_foot_forward_R foot length 0.240 vs width 0.137, toe at y -0.165
+[PASS] geom_left_right_symmetry hand mirror error 0.00000 m
+[PASS] geom_head_size head+neck above shoulders = 33% of height
+[PASS] geom_faces_forward front-most head patch centred at x -0.000, y -0.280 (Blender -Y = glTF +Z front)
+[FAIL] geom_tpose_span span 1.323 m vs height 1.961 m
+[PASS] skin_in_glb 1 skins, 68 skinned primitives
+[PASS] armature_present 1 armatures
+[PASS] expected_bones 17 bones
+[PASS] meshes_bound_to_armature all meshes skinned
+[PASS] rest_pose_arm_bones_horizontal_L upper_arm->hand dir (1.0, 0.0, 0.0)
+[PASS] rest_pose_leg_bones_vertical_L thigh->foot dir (0.0, -0.0, -1.0)
+[PASS] rest_pose_arm_bones_horizontal_R upper_arm->hand dir (-1.0, 0.0, 0.0)
+[PASS] rest_pose_leg_bones_vertical_R thigh->foot dir (0.0, -0.0, -1.0)
+VALIDATION FAIL: 32/33 checks passed
