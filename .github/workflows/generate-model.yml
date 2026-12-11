@@ -104,8 +104,7 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
           set -euo pipefail
-          base="https://download.blender.org/release/Blender${BLENDER_SERIES}"
-          file="blender-${BLENDER_VERSION}-linux-x64.tar.xz"
+          base="https://mirror.blender.org/release/Blender${BLENDER_SERIES}"          file="blender-${BLENDER_VERSION}-linux-x64.tar.xz"
           curl -fsSL --retry 3 -o "/tmp/$file" "$base/$file"
           if curl -fsSL --retry 3 -o /tmp/blender.sha256 "$base/blender-${BLENDER_VERSION}.sha256"; then
             (cd /tmp && grep " $file\$" blender.sha256 | sha256sum -c -)
